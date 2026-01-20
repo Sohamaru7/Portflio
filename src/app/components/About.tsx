@@ -15,22 +15,35 @@ export function About() {
           </div>
           <div>
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              Hey there! I got into web development about six months ago after seeing my
-              friend redesign a local coffee shop's website. Thought to myself, "I could
-              probably figure that out," and here we are. Still learning, still making
-              mistakes, but having a lot of fun with it.
+              Hi, I'm Som. I'm someone who stays calm, patient, and focused, and I
+              tend to work best when I can tune out the noise and concentrate on
+              things I actually enjoy. I like spending time on my own projects,
+              whether that's designing, building, or just figuring things out at
+              my own pace. I'm working toward becoming a UI designer/developer,
+              and I'm especially drawn to modern technology—clean interfaces,
+              smooth interactions, and thoughtful details. I care about clarity,
+              balance, and creating things that feel natural to use rather than forced.
             </p>
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-4">
-              Right now I'm working my way through HTML and CSS fundamentals. The tricky
-              part? Flexbox. The satisfying part? When something finally looks good on
-              both my laptop and my phone. I've been building small projects to practice—
-              nothing fancy yet, but each one teaches me something new.
+              Right now, I'm working through HTML and CSS fundamentals, getting
+              comfortable with layout, spacing, and responsiveness. Flexbox still
+              trips me up sometimes, but seeing a layout finally work on both my
+              laptop and my phone makes it worth it. Alongside that, I'm learning
+              Python and starting to explore AI and machine learning, piece by piece.
+              I'm also getting familiar with UI design tools like Figma to better
+              understand how design decisions translate into real interfaces. I've
+              been building small projects to practice—nothing flashy yet, but each
+              one teaches me something useful and moves me forward.
             </p>
             <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-              Outside of coding, you'll find me sketching website layouts in my notebook
-              (old habit from my design days) or trying to convince my family that "no, I
-              can't hack someone's Instagram." I'm looking forward to picking up JavaScript
-              next and maybe diving into some real freelance work.
+              Outside of coding, I spend a lot of time around tech in general—phones,
+              PCs, and anything new that catches my interest. I'm also into cars and
+              bikes, and I still do a bit of drawing now and then. Traveling is
+              something I enjoy, whether it's exploring new places or just stepping
+              away for a while. On the learning side, I'm planning to pick up
+              JavaScript next and I've started learning Flutter to get into mobile
+              app development. I'm aiming to eventually turn these skills into
+              real-world projects and freelance work.
             </p>
           </div>
         </div>
